@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Ontario Pumps — Managed and Operated by Volontor">
+  <g transform="translate(5.695,0) scale(0.81356)"><rect width="281" height="295" rx="62" fill="#0F2B5B"/><g transform="translate(-13.68,18.56) scale(0.84)">
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 90.8,68.0 L 71.9,87.2 L 53.0,106.5 L 51.2,110.0 L 49.5,113.5 L 49.5,135.5 L 49.5,157.5 L 51.4,161.0 L 53.2,164.5 L 70.8,182.2 L 88.4,200.0 L 142.6,200.0 L 160.2,182.2 L 177.8,164.5 L 179.6,161.0 L 181.5,157.5 L 181.5,135.5 L 181.5,113.5 L 179.8,110.0 L 178.0,106.5 L 159.1,87.2 L 140.2,68.0 Z M 102.8,92.0 L 90.0,104.6 L 77.1,117.2 L 75.6,120.5 L 74.0,123.8 L 74.0,133.7 L 74.0,143.5 L 74.7,147.4 L 75.3,151.2 L 87.2,163.1 L 99.2,175.0 L 101.3,175.5 L 103.5,176.1 L 127.5,176.1 L 129.7,175.5 L 131.8,175.0 L 143.8,163.1 L 155.7,151.2 L 156.3,147.4 L 157.0,143.5 L 157.0,133.7 L 157.0,123.8 L 155.4,120.5 L 153.9,117.2 L 141.0,104.6 L 128.2,92.0 Z"/>
+  <g class="op-impeller" fill="#26A9FF">
+  <circle cx="115.5" cy="134" r="36.5" fill="none" stroke="none"/>
+  <polygon points="110.3,124.5 121.3,126.0 128.0,101.0 108.0,99.5"/>
+  <polygon points="126.3,134.2 119.5,143.0 137.8,161.3 149.1,144.8"/>
+  <polygon points="109.9,143.3 105.7,133.0 80.7,139.7 89.4,157.7"/>
+</g>
+<circle cx="115.5" cy="134" r="7" fill="#FFFFFF"/>
+<circle cx="115.5" cy="134" r="3" fill="#0F2B5B"/>
+  <g transform="translate(66.60,0)"><path d="M 134.7,122.5 L 122.9,135.0 L 162.2,135.0 C 206.3,135.0 206.3,135.1 212.7,142.3 C 218.2,148.6 218.6,160.9 213.6,167.4 C 208.2,174.5 208.7,174.4 177.0,175.0 L 148.5,175.5 L 148.2,207.2 L 148.0,239.0 L 160.5,239.0 L 173.0,239.0 L 173.2,219.7 L 173.5,200.5 L 192.5,200.0 C 210.5,199.5 211.8,199.4 217.3,196.8 C 224.2,193.6 232.4,185.5 236.4,178.1 C 251.0,150.9 235.6,115.7 206.9,111.1 C 203.9,110.6 189.1,110.1 174.0,110.0 L 146.5,109.9 L 134.7,122.5 Z" fill="#26A9FF"/></g>
+</g></g>
+  <text x="274" y="124" font-family="Montserrat, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">ONTARIO <tspan fill="#5EC2FF">PUMPS</tspan></text>
+  <text x="276" y="168" font-family="Montserrat, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="3" fill="#D6E2F2">MANAGED AND OPERATED BY VOLONTOR</text>
+</svg>
