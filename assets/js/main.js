@@ -218,6 +218,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const sent = payload && (payload.success === true || payload.success === 'true');
         if (res.ok && sent) {
           setStatus('success', 'Your service request was sent to Volontor Pump Services. We will follow up to book the visit. For immediate help, call 647-474-1490.');
+          try {
+            document.dispatchEvent(new CustomEvent('ontariopumps:lead-success'));
+          } catch (analyticsError) {}
           form.reset();
         } else {
           setStatus('error', 'We could not send the request from this page.');
